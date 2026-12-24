@@ -1,16 +1,15 @@
-## Hi there 👋
+# SiloTools Studio
 
-<!--
-**SiloTools/SiloTools** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Privacy-first Chrome extensions and local browser utilities. Zero cloud uploads, zero tracking, zero accounts.
 
-Here are some ideas to get you started:
+## Tools
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **[SiloVault](https://silovault.netlify.app/)** — Organize ChatGPT, Claude & Gemini chats into folders, bookmark prompts, and export full long threads to Markdown (Obsidian-ready), HTML, CSV, or PDF 100% locally.
+  - [Install on Chrome Web Store](https://chromewebstore.google.com/detail/ibfofibglhdeahipmglcjdapkhdnpcgc)
+- **[SiloPDF](https://silopdf.netlify.app/)** — Offline PDF merger, splitter, rotator, watermarker, image-to-PDF converter, and hidden XMP metadata scrubber. Works in 8 languages with zero server uploads.
+  - [Install on Chrome Web Store](https://chromewebstore.google.com/detail/pjhabajegdemdbiaaakcpplkknkdoche)
+
+## Links
+- YouTube: [@SiloTools](https://www.youtube.com/@SiloTools)
+- Instagram: [@silotools](https://www.instagram.com/silotools/)
+- Reddit: [u/SiloTools](https://www.reddit.com/user/SiloTools/)
